@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="Asianet.in@HD" site_id="LIVETV_LIVETVCHANNEL_ASIANET_HD">Asianet HD</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="ManoramaNews.in@SD" site_id="LIVETV_LIVETVCHANNEL_MANORAMA_NEWS">Manorama News</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="MazhavilManorama.in@HD" site_id="LIVETV_LIVETVCHANNEL_MAZHAVIL_MANORAMA_HD">Mazhavil Manorama HD</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="NewsMalayalam24x7.in@SD" site_id="LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7">NEWS MALAYALAM 24 X 7</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="News18Kerala.in@SD" site_id="LIVETV_LIVETVCHANNEL_NEWS18_KERALA">News18 Kerala</channel>
+  <channel site="tataplay.com" lang="en" xmltv_id="RealNewsKerala.in@SD" site_id="1018">Real News Kerala</channel>
+  <channel site="tataplay.com" lang="en" xmltv_id="Shalom.in@SD" site_id="457">Shalom TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="Shalom.in@Global" site_id="LIVETV_LIVETVCHANNEL_SHALOM_TV">Shalom TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="SonyYay.in@SD" site_id="LIVETV_LIVETVCHANNEL_SONY_YAY">Sony Yay</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="SunSurya.in@HD" site_id="LIVETV_LIVETVCHANNEL_SURYA_HD">Sun Surya HD</channel>
+  <channel site="tataplay.com" lang="en" xmltv_id="AmritaTV.in@SD" site_id="178">Amrita TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="KairaliNews.in@SD" site_id="LIVETV_LIVETVCHANNEL_KAIRALI_NEWS">Kairali News</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="MathrubhumiNews.in@SD" site_id="LIVETV_LIVETVCHANNEL_MATHRUBHUMI_NEWS">Mathrubhumi News</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="MediaOne.in@SD" site_id="LIVETV_LIVETVCHANNEL_MEDIA_ONE">MEDIA ONE</channel>
+  <channel site="tataplay.com" lang="en" xmltv_id="PowervisionTV.in@SD" site_id="1364">Powervision</channel>
+  <channel site="dishtv.in" lang="en" xmltv_id="DarshanaTV.in@SD" site_id="142774">Darshana TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="DDMalayalam.in@SD" site_id="LIVETV_LIVETVCHANNEL_DD_MALAYALAM">DD Malayalam</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="GoodnessTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_GOODNESS_TV">Goodness TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="JaihindTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_JAIHIND_TV">Jaihind TV</channel>
+  <channel site="tataplay.com" lang="en" xmltv_id="JeevanTV.in@SD" site_id="372">Jeevan TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="KairaliTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_KAIRALI_TV">Kairali TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="KairaliWe.in@SD" site_id="LIVETV_LIVETVCHANNEL_KAIRALI_WE">Kairali We</channel>
+  <channel site="tataplay.com" lang="en" xmltv_id="KappaTV.in@SD" site_id="377">Kappa TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="MazhavilManorama.in@SD" site_id="LIVETV_LIVETVCHANNEL_MAZHAVIL_MANORAMA">Mazhavil Manorama</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="RajMusixMalayalam.in@SD" site_id="LIVETV_LIVETVCHANNEL_RAJ_MUSIX_MALAYALAM">Raj Musix Malayalam</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="RajNewsMalayalam.in@SD" site_id="LIVETV_LIVETVCHANNEL_RAJ_NEWS_MALAYALAM">Raj News Malayalam</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="ReporterTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_REPORTER_TV">REPORTER TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="SafariTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_SAFARI_TV">Safari TV</channel>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="AsianetMovies.in@SD" site_id="LIVETV_LIVETVCHANNEL_ASIANET_MOVIES">Asianet Movies HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BIG_TV_24X7" lang="en" xmltv_id="BigTV24x7.in@SD">Big TV 24x7</channel>
+  <channel site="jiotv.com" site_id="1429" lang="en" xmltv_id="KiteVicters.in@SD">Kite Victers</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_FLOWERS_TV" lang="en" xmltv_id="FlowersTVUSA.us@SD">Flowers TV USA</channel>
+</channels>
