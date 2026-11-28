@@ -1,0 +1,63 @@
+name: Update EPG and publish
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"   # every 12 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get iptv-org/epg
+        uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+          path: epg
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install epg tools
+        working-directory: epg
+        run: npm ci --no-audit --no-fund
+
+      - name: Download guide for our channels
+        working-directory: epg
+        run: |
+          mkdir -p ../public
+          npm run grab --- --channels=../channels.xml --output=../public/guide.xml --days=2 --maxConnections=5
+          gzip -kf ../public/guide.xml
+
+      - name: Add playlists
+        run: |
+          cp *.m3u public/
+          touch public/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
